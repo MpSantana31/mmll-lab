@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+
+# bytecode / builds
+*.py[cod]
+build/
+dist/
+.pytest_cache/
+
+# ferramentas
+.mypy_cache/
+.ruff_cache/
+.DS_Store
